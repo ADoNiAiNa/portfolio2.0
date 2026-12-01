@@ -67,18 +67,14 @@ body {
   justify-content: space-between;
   align-items: center;
   padding: 20px 40px;
-  background: transparent;
-  backdrop-filter: blur(10px); /* Effet verre (Glassmorphism) */
   z-index: 100;
-
-  border-bottom: 0.5px solid white;
 }
 
 .nav-links a {
   color: var(--text-color);
   text-decoration: none;
   margin: 0 15px;
-  font-weight: 400;
+  font-weight: 700;
   font-size: 0.9rem;
   text-transform: uppercase;
   letter-spacing: 1px;
@@ -86,17 +82,7 @@ body {
 
 .nav-links a.active,
 .nav-links a:hover {
-  font-weight: 700;
-  padding: 20px 0 20px 0;
-
-  /*********/
-  
-  
-  border-left: 12px;
-  border-right: 12px;
-  border-top: 12px;
-
-  
+  color: var(--accent-color);
 }
 /************************/
 
