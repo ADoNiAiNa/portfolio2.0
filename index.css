@@ -128,7 +128,7 @@ body {
 }
 
 .cursor {
-  color: var(--accent-color);
+  color: white;
   animation: blinkCursor 0.8s infinite;
 }
 
