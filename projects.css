@@ -406,8 +406,7 @@ body.dark-mode .project-frame {
 
 .project-info {
   /*margin-top: 20px;*/
-  border-top: 2px solid #ffffff;
-  border-bottom: 2px solid #ffffff;
+}
 
   padding: 15px;
 }
