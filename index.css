@@ -68,6 +68,9 @@ body {
   align-items: center;
   padding: 20px 40px;
   z-index: 100;
+
+  background: transparent;
+  backdrop-filter: blur(80px);
 }
 
 .nav-links a {
