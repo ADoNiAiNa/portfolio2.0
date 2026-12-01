@@ -74,15 +74,15 @@ body {
   color: var(--text-color);
   text-decoration: none;
   margin: 0 15px;
-  font-weight: 700;
+  font-weight: 400;
   font-size: 0.9rem;
   text-transform: uppercase;
   letter-spacing: 1px;
 }
 
-.nav-links a.active,
-.nav-links a:hover {
-  color: var(--accent-color);
+.nav-links a.active,{
+  font-weight: 700;
+  
 }
 /************************/
 
