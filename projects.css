@@ -139,13 +139,7 @@ body {
   
 }
 
-.gallery-sidebar h3 {
-  font-size: 0.8rem;
-  text-transform: uppercase;
-  letter-spacing: 2px;
-  margin-bottom: 20px;
-  opacity: 0.5;
-}
+
 
 .filter-menu-vertical {
   display: flex;
@@ -168,22 +162,9 @@ body {
 
 /************************************/
 
-.filter-btn:hover {
-  /**/
-  box-shadow: 0 2px 35px #ffffff;
-  border-radius: 55px;
-  border: 2.5px solid white;
-}
-
 .filter-btn.active {
   font-weight: 100;
   font-family: Verdana, Geneva, Tahoma, sans-serif;
-
-  box-shadow: 0 2px 35px #ffffff;
-  border-radius: 55px;
-  border: 2.5px solid white;
-
-  background-color: white;
   color: #000000;
 }
 
