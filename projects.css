@@ -159,6 +159,7 @@ body {
   cursor: pointer;
   transition: var(--transition);
   position: relative;
+  opacity: 0.75;
 }
 
 /************************************/
@@ -166,7 +167,7 @@ body {
 .filter-btn.active {
   font-weight: 100;
   font-family: Verdana, Geneva, Tahoma, sans-serif;
-  color: #000000;
+  opacity: 1;
 }
 
 /************************************/
