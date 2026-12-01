@@ -84,12 +84,6 @@ body {
 }
 /************************/
 
-#theme-toggle {
-  background: none;
-  border: none;
-  font-size: 1.5rem;
-  cursor: pointer;
-}
 
 .page-container {
   padding: 120px 5% 50px 5%; /* Espace pour que  la navbar ne cache pas */
@@ -155,19 +149,17 @@ body {
   background: transparent;
   border: none;
   color: var(--text-color);
-  font-family: inherit;
   cursor: pointer;
   transition: var(--transition);
   position: relative;
-  opacity: 0.75;
+  
 }
 
 /************************************/
 
 .filter-btn.active {
   font-weight: 100;
-  font-family: Verdana, Geneva, Tahoma, sans-serif;
-  opacity: 1;
+  color: var(--accent-color);
 }
 
 /************************************/
