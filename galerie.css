@@ -83,12 +83,7 @@ body {
 }
 /************************/
 
-#theme-toggle {
-  background: none;
-  border: none;
-  font-size: 1.5rem;
-  cursor: pointer;
-}
+
 
 
 .page-container {
@@ -149,7 +144,6 @@ body {
     background: transparent;
     border: none;
     color: var(--text-color);
-    font-family: inherit;
     cursor: pointer;
     transition: var(--transition);
     position: relative;
