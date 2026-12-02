@@ -121,19 +121,20 @@ body {
 }
 
 .gallery-sidebar {
-    position: sticky;
-    top: 120px;
-    padding-right: 20px;
-    border-right: 5px solid white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  transition:
+    transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275),
+    box-shadow 0.3s ease;
+
+  position: sticky;
+  top: 120px;
+  padding: 20px;
+    
 }
 
-.gallery-sidebar h3 {
-    font-size: 0.8rem;
-    text-transform: uppercase;
-    letter-spacing: 2px;
-    margin-bottom: 20px;
-    opacity: 0.5;
-}
 
 .filter-menu-vertical {
     display: flex;
@@ -154,25 +155,20 @@ body {
     position: relative;
 }
 
-.filter-btn:hover {
-    background:  #92e002;
-}
 
 .filter-btn.active {
     font-weight: 100;
-    font-family:Verdana, Geneva, Tahoma, sans-serif;
-    background-color: #92e002;
-    color: black;
+    color: var(--accent-color);
 }
 
 .filter-btn.active::before {
-    content: '';
-    position: absolute;
-    left: 0;
-    top: 20%;
-    height: 60%;
-    width: 3px;
-    background:  #7502e0;
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 20%;
+  height: 60%;
+  width: 3px;
+  background:  #7502e0;
 }
 
 /* --- 5. GRILLE D'IMAGES --- */
