@@ -59,6 +59,13 @@ body {
 
 /* --- NAVIGATION --- */
 
+.logo{
+  max-width:50px; 
+  max-height:50px; 
+  background-color: white;
+  
+}
+
 .app-nav {
   position: fixed;
   top: 0;
